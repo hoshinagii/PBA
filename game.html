@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kazoku — Game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sakuraCanvas"></canvas>
+
+  <header>
+    <div class="brand">
+      <img src="assets/sakura.png" alt="Sakura">
+      <h1>Belajar Bahasa Jepang</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="kazoku.html" class="nav-link">Kazoku</a>
+      <a href="kosakata.html" class="nav-link">Kosakata</a>
+      <a href="bunpou.html" class="nav-link">Bunpou</a>
+      <a href="game.html" class="nav-link active">Game</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <button class="back-btn" onclick="history.back()">← Kembali</button>
+    <h2>Game</h2>
+    <p>Pilih game:</p>
+    <section class="grid">
+      <a class="card" href="game1.html">Mencocokkan Kosakata</a>
+      <a class="card" href="game2.html">Pilihan Ganda — Pilihlah salah satu jawaban yang benar</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

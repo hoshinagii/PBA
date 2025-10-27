@@ -1,0 +1,49 @@
+<!-- game1.html (Mencocokkan Kosakata) -->
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game 1 — Mencocokkan Kosakata</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sakuraCanvas"></canvas>
+
+  <header>
+    <div class="brand">
+      <img src="assets/sakura.png" alt="Sakura">
+      <h1>Kazoku — Game</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="game.html" class="nav-link active">Game</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <button class="back-btn" onclick="history.back()">← Kembali</button>
+    <h2>Mencocokkan Kosakata</h2>
+    <p>Klik kosakatanya lalu cocokkan dengan arti dari kosakata tersebut dengan benar!</p>
+
+    <div class="game-controls">
+      <div class="score">Benar: <span id="match-correct">0</span> | Salah: <span id="match-wrong">0</span></div>
+      <button id="match-reset">Reset</button>
+    </div>
+
+    <div class="match-board">
+      <div>
+        <h4>Romaji</h4>
+        <div id="leftList" class="match-list"></div>
+      </div>
+      <div>
+        <h4>Arti</h4>
+        <div id="rightList" class="match-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

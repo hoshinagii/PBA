@@ -1,0 +1,38 @@
+<!-- game2.html (Pilihan Ganda) -->
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game 2 — Pilihan Ganda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sakuraCanvas"></canvas>
+
+  <header>
+    <div class="brand">
+      <img src="assets/sakura.png" alt="Sakura">
+      <h1>Kazoku — Game</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="game.html" class="nav-link active">Game</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <button class="back-btn" onclick="history.back()">← Kembali</button>
+    <h2>Pilihan Ganda</h2>
+    <p>Pilihlah salah satu jawaban yang benar. Kerjakan secara mandiri ya..^^</p>
+    <div class="game-controls">
+      <div class="score">Skor: <span id="mcq-correct">0</span>/<span id="mcq-total">0</span></div>
+      <button id="mcq-reset">Reset</button>
+    </div>
+    <div id="mcq-area" class="mcq"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
